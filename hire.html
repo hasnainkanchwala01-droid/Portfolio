@@ -1,0 +1,673 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hire Me | Hasnain Kanchwala</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: beige;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+}
+
+/* NAVBAR */
+
+.navbar {
+    min-height: 90px;
+    margin: 0 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 38px;
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #222;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: gray;
+}
+
+.hire {
+    background: black;
+    color: white !important;
+    padding: 12px 20px;
+    border-radius: 8px;
+}
+
+/* COMMON SECTIONS */
+
+section {
+    width: 85%;
+    margin: 65px auto;
+    padding: 45px;
+    background-color: bisque;
+    border-radius: 15px;
+}
+
+.heading {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/* WHY HIRE ME */
+
+.why-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.why-box {
+    background: beige;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 8px lightgray;
+    transition: 0.2s;
+}
+
+.why-box:hover {
+    transform: scale(1.09);
+}
+
+.why-box h3 {
+    font-size: 21px;
+}
+
+.why-box p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* SKILLS */
+
+.skill-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.skill-box {
+    background: beige;
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+.skill-box:hover {
+    transform: scale(1.09);
+}
+
+.skill-box h3 {
+    font-size: 22px;
+}
+
+.skill-box p {
+    color: #666;
+    line-height: 1.7;
+}
+
+.progress {
+    width: 100%;
+    height: 10px;
+    background: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 15px;
+}
+
+.progress span {
+    display: block;
+    height: 100%;
+    background: #222;
+    border-radius: 20px;
+}
+
+/* PROJECTS */
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.project-box {
+    background: beige;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 8px lightgray;
+    transition: 0.2s;
+}
+
+.project-box:hover {
+    transform: scale(1.03);
+}
+
+.project-box h3 {
+    font-size: 22px;
+}
+
+.project-box p {
+    color: #666;
+    line-height: 1.7;
+}
+
+.project-box a {
+    display: inline-block;
+    background: black;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 7px;
+    margin-top: 10px;
+}
+
+.project-box a:hover {
+    background: #555;
+}
+
+/* CONTACT */
+
+.contact-container {
+    display: flex;
+    gap: 50px;
+}
+
+.contact-info, .contact-form {
+    width: 50%;
+}
+
+.contact-info p {
+    color: #666;
+    line-height: 1.8;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.contact-form textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+button {
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 25px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #555;
+}
+
+.contact-info a {
+    color: #222;
+    display: block;
+    margin: 15px 0;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #666;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    .navbar {
+        justify-content: center;
+        padding: 20px 0;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    section {
+        width: 92%;
+        padding: 25px;
+        margin: 35px auto;
+    }
+
+    .why-content,
+    .skill-container,
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+
+    .heading {
+        font-size: 28px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+    <div class="logo">Hasnain</div>
+
+    <div class="nav-links">
+
+        <a href="portfolio.html">Home</a>
+
+        <a href="#why">Why Hire Me</a>
+
+        <a href="#skills">Skills</a>
+
+        <a href="#projects">Projects</a>
+
+        <a href="#contact" class="hire">Contact</a>
+
+    </div>
+
+</div>
+
+
+<!-- WHY HIRE ME -->
+
+<section id="why">
+
+    <h1 class="heading">Why Should You Hire Me?</h1>
+
+    <p class="subtitle">
+        I am a passionate Computer Engineering student
+        who loves technology, programming and web development.
+        I am always ready to learn, improve and take on new challenges.
+    </p>
+
+    <div class="why-content">
+
+        <div class="why-box">
+
+            <h3>01. Quick Learner</h3>
+
+            <p>
+                I enjoy learning new technologies and quickly
+                understanding new concepts. I always try to
+                improve my technical knowledge.
+            </p>
+
+        </div>
+
+        <div class="why-box">
+
+            <h3>02. Problem Solving</h3>
+
+            <p>
+                I like solving problems through logical thinking
+                and programming. I focus on finding simple
+                and effective solutions.
+            </p>
+
+        </div>
+
+        <div class="why-box">
+
+            <h3>03. Hardworking</h3>
+
+            <p>
+                I believe in dedication, consistency and
+                completing tasks responsibly. I am always
+                willing to put in my best effort.
+            </p>
+
+        </div>
+
+        <div class="why-box">
+
+            <h3>04. Growth Mindset</h3>
+
+            <p>
+                I believe that learning never stops.
+                I am open to feedback, new experiences
+                and opportunities to grow professionally.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <h1 class="heading">My Technical Skills</h1>
+
+    <p class="subtitle">
+        Here are some of the technologies and tools
+        I have learned and worked with.
+    </p>
+
+    <div class="skill-container">
+
+        <div class="skill-box">
+
+            <h3>HTML</h3>
+
+            <p>
+                HTML is used to create the structure of websites.
+                I use HTML to build web pages, forms,
+                headings, links and different website elements.
+            </p>
+
+            <div class="progress">
+                <span style="width:85%"></span>
+            </div>
+
+        </div>
+
+        <div class="skill-box">
+
+            <h3>CSS</h3>
+
+            <p>
+                CSS helps in designing attractive websites.
+                I use CSS for layouts, colours, typography,
+                spacing, Flexbox and responsive designs.
+            </p>
+
+            <div class="progress">
+                <span style="width:75%"></span>
+            </div>
+
+        </div>
+
+        <div class="skill-box">
+
+            <h3>Python</h3>
+
+            <p>
+                Python is a programming language used for
+                logical operations, problem solving,
+                automation and developing applications.
+            </p>
+
+            <div class="progress">
+                <span style="width:65%"></span>
+            </div>
+
+        </div>
+
+        <div class="skill-box">
+
+            <h3>NumPy</h3>
+
+            <p>
+                NumPy is a Python library used for numerical
+                calculations, arrays and mathematical
+                operations on data.
+            </p>
+
+            <div class="progress">
+                <span style="width:55%"></span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <h1 class="heading">My Projects</h1>
+
+    <p class="subtitle">
+        Here are some of my projects that demonstrate
+        my learning and practical development skills.
+    </p>
+
+    <div class="project-container">
+
+        <!-- PROJECT 1 -->
+
+        <div class="project-box">
+
+            <h3>Aurelia Private Wealth</h3>
+
+            <p>
+                A private wealth management portal designed
+                to provide clients with a digital platform
+                for accessing wealth-related information
+                and managing their financial portfolio.
+            </p>
+
+            <p>
+                <b>Technologies:</b> Web Development
+            </p>
+
+            <a href="https://pvt-wealth-portal.netlify.app/"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Project
+            </a>
+
+        </div>
+
+
+        <!-- PROJECT 2 -->
+
+        <div class="project-box">
+
+            <h3>DevConnect</h3>
+
+            <p>
+                A developer community platform where developers
+                can connect, collaborate, share ideas
+                and grow together.
+            </p>
+
+            <p>
+                <b>Technologies:</b> Web Development
+            </p>
+
+            <a href="https://agent-6b2ff6cc4299632a57c4ea5c--devconnect-112.netlify.app/"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Project
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <h1 class="heading">Let's Connect</h1>
+
+    <p class="subtitle">
+        Have an opportunity or project in mind?
+        Feel free to contact me. I would love to connect with you.
+    </p>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h2>Get In Touch</h2>
+
+            <p>
+                I am open to job opportunities,
+                internships, freelance projects
+                and professional collaborations.
+            </p>
+
+            <a href="mailto:your-email@example.com">
+                Email: your-email@example.com
+            </a>
+
+            <a href="https://www.linkedin.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                LinkedIn
+            </a>
+
+            <a href="https://github.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub
+            </a>
+
+        </div>
+
+
+        <div class="contact-form">
+
+            <h2>Send Me a Message</h2>
+
+            <form id="messageForm">
+
+                <input type="text"
+                       id="name"
+                       placeholder="Your Name"
+                       required>
+
+                <input type="email"
+                       id="email"
+                       placeholder="Your Email"
+                       required>
+
+                <textarea id="message"
+                          placeholder="Your Message"
+                          required></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Hasnain Kanchwala | All Rights Reserved.
+    </p>
+
+    <a href="portfolio.html" style="color:#222;">
+        Back to Home
+    </a>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+document.getElementById("messageForm").addEventListener(
+    "submit",
+    function(event) {
+
+        event.preventDefault();
+
+        const name = document.getElementById("name").value;
+
+        const email = document.getElementById("email").value;
+
+        const message = document.getElementById("message").value;
+
+        const subject = encodeURIComponent(
+            "Portfolio Contact - " + name
+        );
+
+        const body = encodeURIComponent(
+            "Name: " + name +
+            "\nEmail: " + email +
+            "\nMessage: " + message
+        );
+
+        window.location.href =
+            "mailto:your-email@example.com?subject=" +
+            subject + "&body=" + body;
+
+    }
+);
+
+</script>
+
+</body>
+</html>
